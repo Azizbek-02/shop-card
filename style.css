@@ -1,0 +1,282 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #cbcbcb;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+p {
+    margin: 0;
+}
+
+h2 {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cards {
+    width: 520px;
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#pruduct {
+    border-radius: 20px;
+    width: 100%;
+    max-width: 250px;
+    height: 500px;
+    background-color: #ddd;
+    box-shadow: 0 0 15px .45px #00000024;
+    overflow: scroll;
+    z-index: 0;
+    scrollbar-width: none;
+
+}
+
+.title {
+    padding: 15px 0 10px 15px;
+    background-color: #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 9;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ccc;
+    border-radius: 20px;
+    box-shadow: 0 0 8px 0.20px #00000024;
+}
+
+
+.product-cards {
+    padding-left: 15px;
+}
+
+
+
+.card {
+    margin: 0 0 17px 5px;
+    height: 90px;
+    position: relative;
+    border-radius: 20px 0 0 20px;
+
+    .card-img {
+        width: 40%;
+        display: flex;
+        align-items: center;
+
+        img {
+            position: relative;
+            top: -15px;
+            left: -10px;
+        }
+
+    }
+}
+
+.card:nth-child(1) {
+    background-color: rgba(2, 85, 113, 0.142);
+}
+
+.card:nth-child(2) {
+    background-color: rgba(0, 147, 69, 0.142);
+}
+
+.card:nth-child(3) {
+    background-color: rgba(60, 116, 30, 0.221);
+    ;
+}
+
+.card:nth-child(4) {
+    background-color: rgba(10, 9, 9, 0.151);
+    ;
+}
+
+.card:nth-child(5) {
+    background-color: rgba(61, 202, 87, 0.171);
+    ;
+}
+
+.card:nth-child(6) {
+    background-color: rgba(174, 127, 9, 0.241);
+    ;
+}
+
+.card:nth-child(7) {
+    background-color: rgba(7, 135, 135, 0.182);
+    ;
+}
+
+.card:nth-child(8) {
+    background-color: rgba(33, 6, 74, 0.184);
+    ;
+}
+
+.card:nth-child(9) {
+    background-color: rgba(125, 222, 27, 0.268);
+    ;
+}
+
+.card:hover {
+    box-shadow: 0 0 8px 0.20px #00000024;
+}
+
+.desc-btn:hover {
+    box-shadow: 0 0 7px 0.50px #00000024;
+}
+
+.card-desc {
+    width: 65%;
+    padding: 14px 35px 0 0;
+    color: #030d0ee1;
+
+    p {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .number {
+        font-size: 20px;
+        font-weight: 800;
+        margin-bottom: 0;
+    }
+
+    .desc-btn {
+        box-sizing: unset;
+        border: none;
+        border-radius: 20px;
+        padding: 3px 14px;
+        background-color: rgb(89, 0, 255);
+        color: #ffffffec;
+        position: relative;
+        top: 2px;
+        cursor: pointer;
+    }
+
+    .text {
+        width: 100px;
+    }
+}
+
+#order {
+    border-radius: 20px;
+    width: 100%;
+    max-width: 250px;
+    height: 500px;
+    background-color: #ddd;
+    box-shadow: 0 0 15px .45px #00000024;
+    overflow: hidden;
+    .title {
+        margin-bottom: 0;
+    }
+}
+
+#order-card {
+    width: 100%;
+    height: 404px;
+    padding-left: 15px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.order {
+    border-bottom: 3px solid #bbb;
+    margin-top: 15px;
+    z-index: 0;
+}
+
+.order-desc {
+    width: 75%;
+    padding-top: 2px;
+}
+
+.img-order {
+    width: 50px;
+    height: 50px;
+    box-shadow: 0 0 15px .45px #00000024;
+}
+
+.order-desc {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.text {
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.repeat {
+    position: absolute;
+    right: 15px;
+    display: inline-block;
+    padding: 1px 5px;
+    background-color: #ddd;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    font-size: 13px;
+    margin-left: 20px;
+    background-color: rgba(88, 206, 149, 0.315);
+}
+
+.order-number {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.order-btn {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    display: inline;
+    border-radius: 7px;
+    border: 1px solid #777676;
+    color: #fff;
+    background-color: rgba(235, 59, 59, 0.77);
+    cursor: pointer;
+    margin-left: 60px;
+    box-shadow: 0 8px 15px #00000024;
+
+}
+.order-btn:hover{
+    background-color: red;
+    box-shadow: 0 0 8px 0.20px #00000024;
+
+}
+.order-footer {
+    border-top: 3px solid #ccc;
+    padding: 10px 0 10px 15px;
+    background-color: #ddd;
+    z-index: 9;
+    /* border-radius: 0 0 20px 20px; */
+}
+
+#total {
+    font-weight: 600;
+}
